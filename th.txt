@@ -1,0 +1,39 @@
+html --> Hyper text markup language
+             - hyper text --> Link 
+
+
+
+who is devloped html?
+- Tim berners-lee
+
+
+html 1 --> 1991
+html 2 -> 1995
+html 3 --> (jan , 1997)
+html 4 --> (dec , 1997) - 4.2 --> 2000
+html 5 --> 2014 - 5.2 --> 2017
+
+html first website --> https://info.cern.ch  -- 1993
+
+
+what is use html?
+- To create a static structure of website or webpages.
+
+html extensions?
+- .html / .htm 
+
+
+where run html?
+- Browser / client-side 
+
+
+html structure?
+
+<html>
+<head>
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html>
